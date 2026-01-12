@@ -1,0 +1,51 @@
+The end user for Assessment Feedback System (AFS):
+1.	Admin Staff
+2.	Academic Leader
+3.	Lecturer
+4.	Student
+
+The System need to have:
+1.	Login Access
+2.	User Registration
+3.	Grading System
+4.	Create New Classes
+5.	Create New Modules
+6.	Design Assessment Type
+7.	Key In the Assessment Result
+8.	Provide Feedback
+9.	Analyzed Report
+
+User Function:
+1.	Admin
+ 	- Create/Read/Update/Delete end users.
+ 	- Assign lecturers to their respective academic leaders.
+ 	- Define APU grading system.
+ 	- Create new classes for related modules.
+2. Academic Leader
+ 	- Edit personal or individual profile
+ 	- Create/Read/Update/Delete profiles for new modules
+ 	- Assign Lecturers to handle those modules
+ 	- Analyze Report
+3. Lecture
+ 	- Edit personal or individual profile
+ 	- Design module assessment type
+ 	- Key-in assessment marks
+ 	- Provide feedback for each assessment type
+4. Student
+ 	- Edit personal or individual profile
+ 	- Register For Glasses
+ 	- Check individual results
+ 	- Provide comment for the lecturers
+
+General Req:
+⦁	The system submitted should compile and be executed without errors.
+⦁	User input validation should be done to avoid logical error.
+⦁	The system must run continuously.
+⦁	The implementation code must highlight the use of Object-oriented programming concepts.
+⦁	Students should use text files for storing and retrieving data required for the system.
+⦁	Database tools like access, oracle, sql servers, etc. are not allowed.
+⦁	Graphical user interface must be included by using libraries in java.awt and java.swing packages.
+
+
+Potential Idea:
+Login Page Can have forgotten password and admin will contact the student or user tru email for conformation to reset password

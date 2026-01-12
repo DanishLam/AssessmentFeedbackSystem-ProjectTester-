@@ -1,0 +1,5 @@
+ADMIN,123,Admin,admin@gmail.com
+AL,123,Academic Leader,al@gmail.com
+STUDENT,123,Student,student@gmail.com
+LECTURER,123,Teacher,lecturer@gmail.com
+DANISH,1144,Admin,danish@gmail.com
